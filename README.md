@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 07/12/26
 
 ## AIM:
 
@@ -53,10 +53,13 @@
 
 
 ## Output:
+<img width="1911" height="1042" alt="image" src="https://github.com/user-attachments/assets/ff572439-e65d-4c91-b84e-149036b56a6c" />
+<img width="1385" height="566" alt="image" src="https://github.com/user-attachments/assets/7935b548-9f6b-408b-9e8b-1fb299251ead" />
+<img width="1441" height="542" alt="image" src="https://github.com/user-attachments/assets/55300a25-c931-420b-bf38-947c05036c42" />
 
 
-### Name:
-### Register Number: 
+### Name:V Rishon Anand
+### Register Number: 212224240135
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
